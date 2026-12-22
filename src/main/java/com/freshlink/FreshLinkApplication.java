@@ -1,4 +1,4 @@
-package com.freshlink.main;
+package com.freshlink;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -6,8 +6,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class FreshLinkApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(FreshLinkApplication.class, args);
-	}
-
+    public static void main(String[] args) {
+        SpringApplication.run(FreshLinkApplication.class, args);
+    }
 }
