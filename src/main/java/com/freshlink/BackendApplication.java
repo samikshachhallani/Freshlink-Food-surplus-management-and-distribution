@@ -1,4 +1,4 @@
-package com.freshlink.main;
+package com.freshlink;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
